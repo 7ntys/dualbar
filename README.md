@@ -3,6 +3,12 @@
 An ultra-minimal PS4 / PS5 controller app for macOS.
 It lives in your menu bar and does three things.
 
+<p align="center">
+  <img src="docs/menubar.png" width="96" alt="DualBar in the menu bar: a controller icon and 85 %">
+  <br><br>
+  <img src="docs/panel.png" width="313" alt="DualBar panel: battery, hue and brightness sliders, Turn Off Controller, Open at Login, Quit">
+</p>
+
 - **Battery:** see the level at a glance, right in the menu bar.
 - **Lightbar:** pick any hue, dim it, or switch it off.
 - **Power:** turn the controller off with one click.
